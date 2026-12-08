@@ -2,12 +2,12 @@
 
 ### Cloud, customer experience, and data-driven problem solving
 
-I'm an MBA candidate and Computer Information Systems graduate with experience supporting enterprise customers at Amazon Web Services. My work sits at the intersection of **cloud technology, customer success, data analytics, and process optimization**—translating technical signals into clear decisions, better workflows, and stronger customer outcomes.
+I'm an MBA and Computer Information Systems graduate with experience supporting enterprise customers at Amazon Web Services. My work sits at the intersection of **cloud technology, customer success, data analytics, and process optimization**—translating technical signals into clear decisions, better workflows, and stronger customer outcomes.
 
 - ☁️ Supported enterprise customers across **Amazon Connect** and **AWS Amplify**, managing approximately 30 cases per month and coordinating high-severity escalations with engineering teams and Technical Account Managers.
 - 📊 Build local-first analytics and decision-support applications with **Python, SQL, SQLite, and PySide6**.
 - ⚙️ Use structured analysis and AI-assisted development to streamline recurring work, explain tradeoffs, and turn business requirements into practical tools.
-- 🎯 Interested in customer success, technical account management, product management, and cloud-focused roles.
+- 🎯 Open to full-time roles in customer success, technical account management, product management, and cloud-focused teams, hybrid or in person, starting February 2027.
 
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="A pixel-art koi drawn nightly from my public GitHub activity" />
