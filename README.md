@@ -1,13 +1,13 @@
 # Hi, I'm Behnam Ardakanian 👋
 
-### Cloud, customer experience, and data-driven problem solving
+### Technical support, cloud support, and implementation
 
-I'm an MBA and Computer Information Systems graduate with experience supporting enterprise customers at Amazon Web Services. My work sits at the intersection of **cloud technology, customer success, data analytics, and process optimization**—translating technical signals into clear decisions, better workflows, and stronger customer outcomes.
+I recently graduated with my MBA from California State University, Chico (December 2026). Before that, I worked in **AWS Cloud Support**, where I partnered with Technical Account Managers, engineers, and customer leaders to resolve high-severity issues for enterprise customers. That work drew me to customer-facing technical roles.
 
-- ☁️ Supported enterprise customers across **Amazon Connect** and **AWS Amplify**, managing approximately 30 cases per month and coordinating high-severity escalations with engineering teams and Technical Account Managers.
-- 📊 Build local-first analytics and decision-support applications with **Python, SQL, SQLite, and PySide6**.
-- ⚙️ Use structured analysis and AI-assisted development to streamline recurring work, explain tradeoffs, and turn business requirements into practical tools.
-- 🎯 Open to full-time roles in customer success, technical account management, product management, and cloud-focused teams, hybrid or in person, starting February 2027.
+- ☁️ Handled about 30 cases a month across services including **Amazon Connect, SQS, SNS, and Amplify**.
+- 💬 Helped technical and nontechnical stakeholders make sense of problems and what would happen next.
+- ⚙️ Vibe coded tools during my MBA for personal projects and for my graduate student role with Chico State's College of Business, making recurring workflows quicker and easier to repeat.
+- 🎯 Pursuing **Technical Support Engineer, Cloud Support, and Implementation** roles in the San Francisco Bay Area (hybrid or on-site), starting February 2027. Customer Success and Technical Account Management are the natural next step.
 
 <p align="center">
   <img src="koi/koi.gif" width="256" alt="A pixel-art koi drawn nightly from my public GitHub activity" />
@@ -66,7 +66,7 @@ My recent public work emphasizes:
 
 - **Explainable analytics:** transparent health scoring, financial modeling, sensitivity analysis, and risk classification.
 - **Local-first product design:** desktop tools that keep customer, business, and media data on the user's device.
-- **Business and technical alignment:** applications that connect software engineering with customer success, finance, operations, and strategy.
+- **Business and technical alignment:** applications that connect software engineering with customer support, finance, operations, and strategy.
 - **Iterative delivery:** active refinement of documentation, usability, testing, licensing, and portfolio presentation across projects.
 
 ## Connect
@@ -78,5 +78,5 @@ My recent public work emphasizes:
 
 ---
 
-*Thanks for visiting. Explore the projects above or connect with me to discuss cloud, customer success, analytics, and product ideas.*
+*Thanks for visiting. Explore the projects above or connect with me to talk about technical support, cloud, and implementation roles.*
 
