@@ -4,9 +4,9 @@
 
 I recently graduated with my MBA from California State University, Chico (December 2026). Before that, I worked in **AWS Cloud Support**, where I partnered with Technical Account Managers, engineers, and customer leaders to resolve high-severity issues for enterprise customers. That work drew me to customer-facing technical roles.
 
-- ☁️ Handled about 30 cases a month across services including **Amazon Connect, SQS, SNS, and Amplify**.
-- 💬 Helped technical and nontechnical stakeholders make sense of problems and what would happen next.
-- ⚙️ Vibe coded tools during my MBA for personal projects and for my graduate student role with Chico State's College of Business, making recurring workflows quicker and easier to repeat.
+- 🛠️ **Support:** Handled about 30 enterprise cases a month at AWS, including for Fortune 500 customers, by phone, email, and live chat, across **Amazon Connect, SQS, SNS, and Amplify**.
+- 💬 **Explain:** Turned root-cause findings into clear action plans for engineers and customer executives alike during business-critical incidents.
+- ⚙️ **Implement:** During my MBA, vibe coded tools that cut setup for multiple courses in Canvas, the university's online course platform, from hours to minutes, with documentation so non-technical users can reuse them.
 - 🎯 Pursuing **Technical Support Engineer, Cloud Support, and Implementation** roles in the San Francisco Bay Area (hybrid or on-site), starting February 2027. Customer Success and Technical Account Management are the natural next step.
 
 <p align="center">
